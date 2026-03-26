@@ -1,0 +1,25 @@
+{
+  "name": "@tokenusage/tui",
+  "private": true,
+  "type": "module",
+  "module": "src/index.ts",
+  "bin": {
+    "tokenusage": "./src/cli.ts"
+  },
+  "scripts": {
+    "dev": "bun run --watch src/cli.ts",
+    "check-types": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.1.86",
+    "@tokenusage/backend": "workspace:*",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

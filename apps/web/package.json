@@ -1,0 +1,52 @@
+{
+  "name": "web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "serve": "vite preview",
+    "start": "vite",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.2.0",
+    "@clerk/clerk-react": "^5.45.0",
+    "@hookform/resolvers": "^5.1.1",
+    "@tailwindcss/vite": "^4.1.18",
+    "@tanstack/react-router": "^1.141.1",
+    "@tokenusage/backend": "workspace:*",
+    "@tokenusage/env": "workspace:*",
+    "@tokenusage/ui": "workspace:*",
+    "cmdk": "^1.1.1",
+    "convex": "catalog:",
+    "date-fns": "^4.1.0",
+    "dotenv": "catalog:",
+    "embla-carousel-react": "^8.6.0",
+    "input-otp": "^1.4.2",
+    "lucide-react": "catalog:",
+    "next-themes": "^0.4.6",
+    "react": "catalog:",
+    "react-day-picker": "^9.14.0",
+    "react-dom": "catalog:",
+    "react-resizable-panels": "^4.7.2",
+    "recharts": "2.15.4",
+    "sonner": "^2.0.7",
+    "vaul": "^1.1.2",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@tanstack/react-router-devtools": "^1.141.1",
+    "@tanstack/router-plugin": "^1.141.1",
+    "@tokenusage/config": "workspace:*",
+    "@types/node": "^22.13.14",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "^4.3.4",
+    "postcss": "^8.5.3",
+    "tailwindcss": "catalog:",
+    "typescript": "^5",
+    "vite": "^6.2.2"
+  }
+}
